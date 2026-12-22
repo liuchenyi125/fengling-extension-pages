@@ -4,11 +4,13 @@
 
 风聆Studio 是面向 Suno 创作者的电脑端音乐上传与歌词工具，提供 Mac 版和 Windows 版。
 
-- 官网：<https://gnmusic.cn/>
+- [风聆Studio官网（gnmusic.cn）](https://gnmusic.cn/) · [官网和安装包核对方法](https://gnmusic.cn/help/fengling-official-site/)
 - 下载：<https://gnmusic.cn/download/>
 - 安装与使用指南：<https://gnmusic.cn/guide/>
 - 帮助中心：<https://gnmusic.cn/help/>
 - 常见问题：<https://gnmusic.cn/faq/>
+
+[登录助手安装与连接说明](https://liuchenyi125.github.io/fengling-extension-pages/) 对应 [Chrome 商店中的风聆Studio 登录助手](https://chromewebstore.google.com/detail/dmedfhdejdgipmeoepbnioakmmfhhgce)。商店列出的网站是 gnmusic.cn。
 
 这是登录助手的公开静态介绍、帮助与隐私政策镜像，用于 Chrome Web Store 的公开资料链接。
 
